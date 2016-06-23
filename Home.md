@@ -9,7 +9,7 @@ Main Features:
 
 ## Getting started
 
-installation
+[Installation](https://github.com/urban48/debpackager/wiki/installation)
 
 conventions 
 
