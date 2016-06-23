@@ -9,7 +9,7 @@ Main Features:
 
 ## Getting started
 
-installation guide
+installation
 
 conventions 
 
