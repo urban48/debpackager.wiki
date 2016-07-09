@@ -16,6 +16,4 @@ file called project.json (like pom.xml in maven)
 
 [Installation](https://github.com/urban48/debpackager/wiki/installation)
 
-conventions 
-
-examples
+conventions and usage
