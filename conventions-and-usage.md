@@ -2,8 +2,6 @@
 ### project.json
 Like [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html) in maven, project.json hold all the packaging, version and dependencies configuration for your project.
 
-but if you want to make a daemon out of your code, you will need to add another directory with some configuration files.
-
 here is an example of project.json:  
 
 
