@@ -14,7 +14,7 @@ here is an example of project.json:
     {
           "name": "service-foo",
           "install_path": "/opt/service-foo"
-          "exludes": ['tests']
+          "excludes": ['tests']
         }
       ],
       "deb_dependencies": [
