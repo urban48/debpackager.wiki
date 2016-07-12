@@ -38,7 +38,7 @@ here is an example of project.json:
 
 **python**: when type set to python debpackager will create virtualenv with dependencies from your requirements.txt file and package it along with the debian package.
 
-**general**: will package everything in the root directory without any other functionality.
+**general**: will package everything in the project root directory without any other functionality.
 
 debpackager is build so it can be easily extended with more types.
 
