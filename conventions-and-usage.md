@@ -11,7 +11,7 @@ here is an example of project.json:
       "type": "python",
       "repository_url": "https://github.com/foo/project_foo.git",
       "debians": [
-    {
+        {
           "name": "service-foo",
           "install_path": "/opt/service-foo"
           "description": "my package"
