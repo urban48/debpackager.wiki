@@ -14,6 +14,7 @@ here is an example of project.json:
     {
           "name": "service-foo",
           "install_path": "/opt/service-foo"
+          "description": "my package"
           "excludes": ['tests']
         }
       ],
@@ -31,6 +32,8 @@ here is an example of project.json:
 **debians**: array of object that define one or more debian packages to be created.  
 **debians.name**: name of the debian package.  
 **debians.install_path**: path to where the debian package to be extracted on installation.  
+**debians.description**(optional): short description of the package(up to 60 chars).  
+If none  is given or longer then 60 chars, then the description will be set to "debians.name  Package"  
 **debians.excludes**: array of files or directories to be excluded from the package.  
 **deb_dependencies**: array of deb dependencies to be install with the package.
 
