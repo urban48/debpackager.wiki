@@ -13,6 +13,7 @@ here is an example of project.json:
       "debians": [
         {
           "name": "service-foo",
+          "ve_args": ["-p", "python2.7" ],
           "install_path": "/opt/service-foo"
           "description": "my package"
           "excludes": ['tests']
@@ -35,6 +36,8 @@ here is an example of project.json:
 **debians.description**(optional): short description of the package(up to 60 chars).  
 If none  is given or longer then 60 chars, then the description will be set to "debians.name  Package"  
 **debians.excludes**: array of files or directories to be excluded from the package.  
+**debians.ve_args**(optional): array of parameters, that are passed when building virtualenv for the package
+in python type projects 
 **deb_dependencies**: array of deb dependencies to be install with the package.
 
 ### supported projects types
@@ -73,19 +76,3 @@ python daemon project example:
 
 There is a new directory in the project root called `debian` it holds the [maintainer scripts](https://wiki.debian.org/MaintainerScripts) that will run when deploying the package (any script that is not supplied will be considered empty).  
 daemon run script depends on what your Linux working with, System-V script or Upstart script.
-
-And finally to package, run from your project root: `pmg build` - it will create deployable debian, which you can then install (note: if installing with `dpkg -i` deb_dependencies won't be install, you must use `gdebi` if you want the dependencies install as well ) or upload to your repository and use `apt-get`.
-
-
-## usage
-
-    usage: debpackager build [-h] [--install-dependencies] [--no-clean] [-t] [-p] [-v]
-
-    optional arguments:
-      -h, --help            show this help message and exit
-      --install-dependencies
-                            install deb dependencies before build (used for python virtualenv creation)
-      --no-clean            leave behind everything used to create the debian package.
-      -t , --type           set project type, default: auto detect
-      -p , --path           set path to project, default: current location
-      -v , --version        set version manually
