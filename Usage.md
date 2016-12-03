@@ -39,7 +39,7 @@ There are two ways of using debpackager.
  1. building the debian package.
  2. generating all the files necessary for building a debian package.
 
-If your project root directory contains [`project.json`] (https://github.com/urban48/debpackager/wiki/conventions-and-usage#projectjson) both commands can be executed.  
+If your project root directory contains [`project.json`] (https://github.com/urban48/debpackager/wiki/conventions#projectjson) both commands can be executed.  
 the first will create a debian package `.deb`, and the second will create a folder with all the files needed to build the debian package.
 
 ### build 
