@@ -14,8 +14,8 @@ here is an example of project.json:
         {
           "name": "service-foo",
           "ve_args": ["-p", "python2.7" ],
-          "install_path": "/opt/service-foo"
-          "description": "my package"
+          "install_path": "/opt/service-foo",
+          "description": "my package",
           "excludes": ['tests']
         }
       ],
