@@ -16,7 +16,7 @@ here is an example of project.json:
           "ve_args": ["-p", "python2.7" ],
           "install_path": "/opt/service-foo",
           "description": "my package",
-          "excludes": ['tests']
+          "excludes": ["tests"]
         }
       ],
       "deb_dependencies": [
